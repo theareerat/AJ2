@@ -1,0 +1,40 @@
+<!Doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+    <title>Box Model</title>
+</head>
+<body>
+    <h1>Box Model</h1>
+    <div style="
+    background-color: lightblue;
+    width: 300px;
+    height: 200px;
+    >x</div>
+    <div style="
+    background-color: lightgreen;
+    width: 300px;
+    min-width: 200px;
+    max-width: 400px;
+    height: 100px;
+    >
+    Parent
+    <div style="width: 100px; height: 50px; background-color: lightcoral;">Child</div>
+
+
+</div>
+<br>
+<hr>
+<br>
+
+    <div style="
+    margin: 30px;10px;20px;40px;
+    padding: 5px;10px;10px;10px;
+    border: 5px solid oceanic;
+    outline: 5px solid red;
+    background-color: lightblue;
+    width: 300px;
+    height: 200px;"> b </div>"
+</body>
+</html>
